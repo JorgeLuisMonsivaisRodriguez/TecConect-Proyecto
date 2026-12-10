@@ -55,7 +55,7 @@
 ## 6. Revisión cruzada y continuidad
 
 - **Proyecto que revisamos:** XALTIL.
-- **Proyecto que nos revisó:** No se recibió revisión.
+- **Proyecto que nos revisó:** TecConect TIC.
 - **Observaciones y decisiones:** consultar el apartado E del [informe U5](docs/U5/U5-E01_TecConnect_CalidadYCierre.pdf).
 - **Pendientes de continuidad:** consultar el apartado F del mismo informe.
 - **Siguiente paso prioritario:** Validar con TI y Biblioteca el acceso al SII y los permisos de RNF-01, porque esa comprobación determina si la propuesta puede pasar del análisis a una implementación viable.
