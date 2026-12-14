@@ -48,7 +48,7 @@
 
 - **Trello:** [Tablero del proyecto](https://trello.com/b/EZI199d4).
 - **Actividad principal de U5:** [TC][U5-12] Subir PDF y ZIP a Classroom — aún no hay enlace. — Entrega final del informe y seguimiento.
-- **PR individuales U5:** Ángel David Pérez Sánchez — aún no hay; Alfonso Herrera Díaz — aún no hay; Jorge Luis Monsivais Rodríguez — aún no hay; Alexis Rubio Galván — aún no hay.
+- **PR individuales U5:** Ángel David Pérez Sánchez — aún no hay; Alfonso Herrera Díaz — Jorge Luis Monsivais Rodríguez — aún no hay; Alexis Rubio Galván — aún no hay.
 - **Rama de integración U5:** [U5-integracion](https://github.com/JorgeLuisMonsivaisRodriguez/TecConect-Proyecto/tree/U5-integracion).
 - **PR general hacia main:** [Consultar PR del repositorio](https://github.com/JorgeLuisMonsivaisRodriguez/TecConect-Proyecto/pulls).
 
