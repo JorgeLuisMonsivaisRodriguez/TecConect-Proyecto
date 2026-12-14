@@ -18,7 +18,7 @@
 | Ángel David Pérez Sánchez | No pertenecía al equipo | Análisis | Calidad y documentación | Documentación y desarrollo | Análisis y QA |
 | Alfonso Herrera Díaz | Desarrollo | Documentación | Análisis | QA | Desarrollo |
 | Jorge Luis Monsivais Rodríguez | Calidad y documentación | Coordinación y desarrollo | Coordinación y desarrollo | Coordinación y análisis | Documentación |
-| Alexis Rubio Galván | No pertenecía al equipo | No pertenecía al equipo | No pertenecía al equipo | Integrante | Coordinación |
+| Alexis Rubio Galván | No pertenecía al equipo | No pertenecía al equipo | No pertenecía al equipo | Integración añl equipo | Coordinación |
 | Jonathan Alfredo Rodríguez Ramírez | Coordinación | No pertenecía al equipo | No pertenecía al equipo | No pertenecía al equipo | No pertenecía al equipo |
 | Gilberto Juárez Hernández | Análisis | No pertenecía al equipo | No pertenecía al equipo | No pertenecía al equipo | No pertenecía al equipo |
 
