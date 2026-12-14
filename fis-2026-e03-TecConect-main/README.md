@@ -49,10 +49,10 @@
 ## 5. Seguimiento y colaboración
 
 - **Trello:** [Tablero del proyecto](https://trello.com/b/EZI199d4).
-- **Rama de integración U5:** [U5-integracion](https://github.com/JorgeLuisMonsivaisRodriguez/TecConect-Proyecto/tree/U5-integracion).
-- **PR personal de regularización de Ángel David Pérez Sánchez:** [PR #12](https://github.com/JorgeLuisMonsivaisRodriguez/TecConect-Proyecto/pull/12).
-- **PR personal de regularización de Jorge Luis Monsivais Rodríguez:** pendiente de registrar cuando exista.
-- **PR general hacia main:** pendiente de registrar el PR final de regularización cuando exista.
+- **Rama de integración U5:** U5-INTEGRACION.
+- **PR personal de regularización de Ángel David Pérez Sánchez:** [PR #12](https://github.com/JorgeLuisMonsivaisRodriguez/TecConect-Proyecto/pull/12) y [PR #20](https://github.com/JorgeLuisMonsivaisRodriguez/TecConect-Proyecto/pull/20).
+- **PR de Jorge Luis Monsivais Rodríguez:** [PR #13](https://github.com/JorgeLuisMonsivaisRodriguez/TecConect-Proyecto/pull/13).
+- **PR general hacia main:** [PR #22](https://github.com/JorgeLuisMonsivaisRodriguez/TecConect-Proyecto/pull/22).
 
 ## 6. Revisión cruzada y continuidad
 
